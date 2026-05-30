@@ -14,7 +14,7 @@
 
 ## About Me
 
-Fifth semester EE student at NUST building real systems rather than just studying them.
+Electrical Engineering student at NUST building real systems rather than just studying them.
 Fourteen completed projects across embedded systems, digital logic, analog circuit design,
 power electronics, and electromagnetics.
 
@@ -82,7 +82,7 @@ real operating equipment.
 ## Education
 
 **B.E. Electrical Engineering**
-Pakistan Navy Engineering College (PNEC), NUST · 2024 to 2028
+National University of Sciences and Technology (PNEC), NUST · 2024 to 2028
 
 ---
 
