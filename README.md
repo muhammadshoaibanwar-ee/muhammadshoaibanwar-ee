@@ -41,7 +41,7 @@ real operating equipment.
 
 `Analog Design` `Op-Amp` `NI Multisim` `Vero Board`
 
-### Wireless Charging Tile — First-Principles EM Design
+### Wireless Charging Tile - First-Principles EM Design
 > Coil derived analytically from Biot-Savart Law and Faraday's Law.
 > 32 turns deliver 5.04 A at 5 cm separation at 100 kHz on a Qi-compatible
 > spiral. Confirmed by custom Python simulation.
